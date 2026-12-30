@@ -12,23 +12,27 @@ export default function Footer() {
           </div>
 
           <div className="footer__right">
-            <a href="mailto:senapatirishit@gmail.com" className="footer__link">
-              senapatirishit@gmail.com
-            </a>
-            <a
-              href="https://linkedin.com/in/rishit-senapati"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="footer__link"
-            >
-              LinkedIn
-            </a>
-            <a
-              href="https://drive.google.com/file/d/1Wg0nkIPfwoXJMXejR-rO5mbp9MB7ElOG/view?usp=drive_link"
-              className="footer__link footer__link--accent"
-            >
-              Resume ↓
-            </a>
+            <div style={{ display: 'flex', gap: '28px', flexWrap: 'wrap', alignItems: 'center' }}>
+              <a href="mailto:senapatirishit@gmail.com" className="footer__link">
+                senapatirishit@gmail.com
+              </a>
+              <a
+                href="https://linkedin.com/in/rishit-senapati"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer__link"
+              >
+                LinkedIn
+              </a>
+              <a
+                href="/Rishit_Senapati_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer__link footer__link--accent"
+              >
+                Resume ↓
+              </a>
+            </div>
           </div>
         </div>
 
