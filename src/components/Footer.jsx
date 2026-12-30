@@ -12,38 +12,26 @@ export default function Footer() {
           </div>
 
           <div className="footer__right">
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
-              <div style={{ display: 'flex', gap: '28px', flexWrap: 'wrap', alignItems: 'center' }}>
-                <a href="mailto:senapatirishit@gmail.com" className="footer__link">
-                  senapatirishit@gmail.com
-                </a>
-                <a
-                  href="https://linkedin.com/in/rishit-senapati"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer__link"
-                >
-                  LinkedIn
-                </a>
-                <a
-                  href="https://drive.google.com/file/d/1HJ2-za4zg4YvS2ycDs0NmhnatVRwHUeX/view"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer__link footer__link--accent"
-                >
-                  Resume ↓
-                </a>
-              </div>
-
-              <span
-                style={{
-                  fontSize: '0.7rem',
-                  color: 'rgba(136, 136, 128, 0.5)',
-                  letterSpacing: '0.01em',
-                }}
+            <div style={{ display: 'flex', gap: '28px', flexWrap: 'wrap', alignItems: 'center' }}>
+              <a href="mailto:senapatirishit@gmail.com" className="footer__link">
+                senapatirishit@gmail.com
+              </a>
+              <a
+                href="https://linkedin.com/in/rishit-senapati"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer__link"
               >
-                *Inquiries via Upwork? Please reach out directly through the Upwork platform to comply with ToS.
-              </span>
+                LinkedIn
+              </a>
+              <a
+                href="/Rishit_Senapati_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer__link footer__link--accent"
+              >
+                Resume ↓
+              </a>
             </div>
           </div>
         </div>

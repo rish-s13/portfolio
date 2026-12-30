@@ -6,30 +6,30 @@ const projects = [
     name: 'Glyph',
     tag: 'Personal Knowledge System',
     points: [
-      'Location-based retrieval replacing keyword search',
-      'Reduced friction across physical-digital workflows',
+      'Spatial shelf-mapping replacing keyword search across 1,000+ items',
+      'Designed a 3-pane Scholar Workspace with side-by-side OCR verification',
     ],
-    href: 'https://titanium-menu-6cc.notion.site/Glyph-Personal-Knowledge-Ecosystem-for-Physical-Digital-Libraries-32e5e51a3ce2807db422ec4e0a361490',
+    href: 'https://titanium-menu-6cc.notion.site/Case-Study-Glyph-4455e51a3ce280f689c7db708bb9338c',
   },
   {
     num: '03',
-    name: 'OxyNEET',
-    tag: 'Learning Dashboard',
+    name: 'OxyNEET 2.0',
+    tag: 'Clinical Retention Engine',
     points: [
-      'Prioritised learning gaps across 19 subjects',
-      'Reduced cognitive load through hierarchy',
+      'Designed a 19-subject triage hub and pinned-vitals vignette solver',
+      'Engineered Anki-derived spaced repetition and retention heatmaps',
     ],
-    href: 'https://titanium-menu-6cc.notion.site/OxyNEET-NEET-PG-Preparation-Helper-31d5e51a3ce2803787a2c5fcbc924989',
+    href: 'https://titanium-menu-6cc.notion.site/Case-Study-OxyNEET-2-0-4455e51a3ce280288c3beb54f6f9e0eb',
   },
   {
     num: '04',
     name: 'Aura',
-    tag: 'Behavioural Wellness System',
+    tag: 'Behavioral Wellness System',
     points: [
-      'Replaced streak pressure with consistency tracking',
-      'Designed low-friction interactions',
+      'Replaced analytical graphs with an ambient "social battery" visualization',
+      'Built zero-typing chip logging and predictive energy forecasting',
     ],
-    href: 'https://titanium-menu-6cc.notion.site/Aura-Mental-Wellness-Tool-3255e51a3ce2800c8a18c8187ebb527b',
+    href: 'https://titanium-menu-6cc.notion.site/Case-Study-Aura-4455e51a3ce2802192acdb1517833e19',
   },
 ]
 
@@ -42,7 +42,7 @@ export default function Work() {
         </div>
 
         <div className="work__list">
-          {projects.map((p, i) => (
+          {projects.map((p) => (
             <a
               key={p.num}
               href={p.href}

@@ -2,37 +2,18 @@ import './About.css'
 
 const skills = {
   Design: [
-    'UX Research',
-    'Information Architecture',
-    'Interaction Design',
-    'Behavioural Design',
-    'User Flows',
-    'Wireframing',
-    'Prototyping',
-    'Cognitive Load Reduction',
-    'Progressive Disclosure',
-    'Data Visualization',
-    'Spatial Analysis',
-    'Design Systems',
-    'Responsive Web Design',
+    'Information Architecture', 'Interaction Design', 'User Flows',
+    'Wireframing', 'High-Fidelity UI', 'Design Systems',
+    'Token Architecture', 'Mobile-First Design', 'Progressive Disclosure',
+    'Cognitive Load Reduction', 'Developer Handoff',
   ],
   Product: [
-    'Product Thinking',
-    'Problem Framing',
-    'Decision Systems',
-    'Usability Thinking',
-    'Iteration',
-    'Metrics Thinking',
-    'Systems Thinking',
-    'Information System Design',
-    'Accessibility & Safety Design',
+    'Problem Framing', 'UX Strategy', 'Behavioral Design',
+    'Accessibility (WCAG)', 'AI Prototyping',
   ],
   Tools: [
-    'Figma',
-    'Notion',
-    'Webflow',
-    'Squarespace',
-    'Zeffy / E-Commerce Integrations',
+    'Figma', 'Moodle LMS', 'Squarespace (Custom CSS)',
+    'FigJam', 'Notion',
   ],
 }
 
@@ -48,13 +29,13 @@ export default function About() {
 
           {/* Right: content */}
           <div className="about__content">
-          <p className="about__summary">
-            Product Designer with experience shaping complex, system-driven products — from research and UX architecture through interaction design and iteration.
-          </p>
+            <p className="about__summary">
+              Product Designer with a Computer Science background shaping complex, system-driven products — from problem framing and information architecture through interaction design and production handoff.
+            </p>
 
-          <p className="about__summary about__summary--muted">
-            I focus on structuring information, defining decision flows, and translating complex systems into clear, low-friction, and inclusive experiences that support confident user decisions.
-          </p>
+            <p className="about__summary about__summary--muted">
+              I focus on structuring information, defining decision flows, and translating complex systems into clear, low-friction, and accessible experiences that support confident user decisions.
+            </p>
 
             <div className="about__skills">
               {Object.entries(skills).map(([category, items]) => (
