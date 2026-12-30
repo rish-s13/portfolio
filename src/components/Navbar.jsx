@@ -4,7 +4,7 @@ import './Navbar.css'
 const links = [
   { label: 'About', href: '#about' },
   { label: 'Work', href: '#experience' },
-  { label: 'Resume', href: 'https://drive.google.com/file/d/1Wg0nkIPfwoXJMXejR-rO5mbp9MB7ElOG/view?usp=drive_link', external: true },
+  { label: 'Resume', href: '/Rishit_Senapati_Resume.pdf', external: true },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/rishit-senapati', external: true },
 ]
 

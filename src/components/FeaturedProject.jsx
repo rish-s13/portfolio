@@ -46,10 +46,10 @@ export default function FeaturedProject() {
 
             <div className="featured__points">
               {[
-                'Designed a guided validation flow across five decision dimensions',
-                'Translated complex outputs into clear, scannable insights',
-                'Built a radar-based scoring system for rapid interpretation',
-                'Led the full design process from problem framing to iteration',
+                'Designed a 5-pillar input framework to eliminate blank-page friction and structure raw logic',
+                'Created scannable Venture Score cards and dual-persona feedback modes (Mentor vs. Roast)',
+                'Built a 5-axis radar chart visualizing non-linear startup viability at a glance',
+                'Shipped a working MERN + Groq SDK prototype in a 72-hour sprint, debugging MongoDB and Clerk auth',
               ].map((pt, i) => (
                 <div
                   key={i}
@@ -63,7 +63,7 @@ export default function FeaturedProject() {
 
             <div className={`featured__actions ${visible ? 'reveal delay-7' : ''}`}>
               <a
-                href="https://titanium-menu-6cc.notion.site/Pitch-Perfect-The-AI-Investor-Suite-3405e51a3ce2807fafa4e1522bd711ef?pvs=74"
+                href="https://titanium-menu-6cc.notion.site/Case-Study-PitchPerfect-4445e51a3ce28070b83afc0c7cec7811"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="featured__btn featured__btn--primary"
@@ -87,7 +87,7 @@ export default function FeaturedProject() {
               </a>
 
               <a
-                href="https://pitch-perfect-mb3m.onrender.com/"  // ← PUT YOUR DEPLOYED LINK HERE
+                href="https://pitch-perfect-mb3m.onrender.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="featured__btn featured__btn--secondary"
